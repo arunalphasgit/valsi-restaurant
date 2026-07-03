@@ -1,0 +1,32 @@
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+              url('images/ChatGPT\ Image\ Jul\ 3\,\ 2026\,\ 11_26_57\ PM.png');
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.custom-btn {
+  background-color: #c49b63; /* Match the gold/tan color in your image */
+  border-color: #c49b63;
+  padding: 10px 30px;
+  border-radius: 0; /* To match the rectangular style in the image */
+}
+.valsi-font {
+  font-family: 'Cascadia Code', 'Fira Code','cursive', monospace;
+  color: #c49b63; /* Match the gold/tan color in your image */
+  font-size: 2.5rem;
+}
+body{
+  background-color: #f5f5f5; /* Light gray background for the body */
+}
+.btn {
+  background-color: #c49b63; /* Match the gold/tan color in your image */
+  border-color: #c49b63;
+  color: #fff; /* White text for contrast */
+border-bottom-color: #a67c52; /* Darker shade for the bottom border */
+border-top-color: #a67c52; /* Darker shade for the top border */
+border-left-color: #a67c52; /* Darker shade for the left border */
+border-right-color: #a67c52; /* Darker shade for the right border */
+outline-color: #a67c52; /* Darker shade for the outline */
+align-items: stretch; /* Stretch the button to fill the container */
+}
